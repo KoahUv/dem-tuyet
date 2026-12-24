@@ -1,0 +1,2 @@
+Chép file nhạc vào thư mục này và đặt tên là: song.mp3
+Không có file thì trang vẫn chạy, nút nhạc tự ẩn.
